@@ -3,14 +3,13 @@ cask "laochen-studio" do
   version "0.7.0"
   sha256 "ebf332dbe162b8c5a9ca1f34bc07ca67400fc09f04abd58f9e32aea94c128944"
 
-  url "https://github.com/FlashingChen/laochen-studio/releases/download/v#{version}/LaochenStudio-v#{version}-macos-#{arch}.zip",
-      verified: "github.com/FlashingChen/laochen-studio/"
+  url "https://github.com/FlashingChen/laochen-studio/releases/download/v#{version}/LaochenStudio-v#{version}-macos-#{arch}.zip"
   name "Laochen Studio"
   desc "Agent-native open-source macOS screen recorder & lightweight editor"
   homepage "https://studio.chenyuxia.com/"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "LaochenStudio.app"
   binary "laochen"
