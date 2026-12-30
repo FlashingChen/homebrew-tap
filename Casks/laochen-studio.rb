@@ -1,7 +1,7 @@
 cask "laochen-studio" do
   arch arm: "arm64"
-  version "0.7.2"
-  sha256 "70d4049fb71033d865c862c68d2d9aecd8bd63afff0bdbf360823111ddd05aff"
+  version "0.7.3"
+  sha256 "7b0783dd1824532b3c196e764420a67ec9197d94dff17df98e47d89a183d8298"
 
   url "https://github.com/FlashingChen/laochen-studio/releases/download/v#{version}/LaochenStudio-v#{version}-macos-#{arch}.zip"
   name "Laochen Studio"
@@ -13,12 +13,6 @@ cask "laochen-studio" do
 
   app "LaochenStudio.app"
   binary "laochen"
-
-  caveats <<~EOS
-    GitHub Release builds are currently ad-hoc signed and not Apple-notarized.
-    If macOS warns on first launch, clear quarantine once:
-      xattr -cr /Applications/LaochenStudio.app
-  EOS
 
   zap trash: [
     "~/Library/Application Support/LaochenStudio",
