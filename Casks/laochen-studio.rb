@@ -1,7 +1,7 @@
 cask "laochen-studio" do
   arch arm: "arm64"
-  version "0.7.4"
-  sha256 "f82bfe97d5ffb743c98ea34720cfde2c26abfcf99a452e74d1cdb02568c4612e"
+  version "0.7.5"
+  sha256 "06e8a9065a46189a4c02f39bb30f5ecaa79599600eb1c6bebf5c4cedf2f127d7"
 
   url "https://github.com/FlashingChen/laochen-studio/releases/download/v#{version}/LaochenStudio-v#{version}-macos-#{arch}.zip"
   name "Laochen Studio"
